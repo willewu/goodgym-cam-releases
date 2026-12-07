@@ -1,10 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.1/goodgym-cam-1.1.apk",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2/goodgym-cam-1.2.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.1/goodgym-cam-1.1.apk"
+    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2/goodgym-cam-1.2.apk"
   ],
-  "changelog": "- 应用内「检查更新」（手动触发，不自动联网）\n- 可调分辨率/帧率/JPEG 画质/摄像头/变焦\n- 修复 MIUI 忽略目标分辨率导致推流极慢的问题",
-  "sha256": "f4b10487fc6c3bc472e895d911fffd560e3ef402d349eef2a352bdf663775e1f"
+  "changelog": "- 推流访问码：电脑连接需输入手机屏幕上的 6 位数字；错误访问码不会打断现有画面\n- 桌面端连接对话框支持访问码，发现列表标注「需访问码」\n- 画面顶部新增关键点质量提示（脚踝/关键点缺失、竖屏模式不匹配、漂移等）\n- 覆盖安装保留数据",
+  "sha256": "4579e1bcb7d7814473a6d6a10184f4e8830d5b42117af8af4d6f3c5f4e049862"
 }
