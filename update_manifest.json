@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2/goodgym-cam-1.2.apk",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.1/goodgym-cam-1.2.1.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2/goodgym-cam-1.2.apk"
+    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.1/goodgym-cam-1.2.1.apk"
   ],
-  "changelog": "- 推流访问码：电脑连接需输入手机屏幕上的 6 位数字；错误访问码不会打断现有画面\n- 桌面端连接对话框支持访问码，发现列表标注「需访问码」\n- 画面顶部新增关键点质量提示（脚踝/关键点缺失、竖屏模式不匹配、漂移等）\n- 覆盖安装保留数据",
-  "sha256": "4579e1bcb7d7814473a6d6a10184f4e8830d5b42117af8af4d6f3c5f4e049862"
+  "changelog": "- 推流访问码：电脑连接需输入手机屏幕上的 6 位数字；错误访问码不会打断现有画面\n- 桌面端连接对话框支持访问码，发现列表标注「需访问码」\n- 画面顶部新增关键点质量提示（脚踝/关键点缺失、竖屏模式不匹配、漂移等）\n- 修复点击「下载并安装」时的崩溃（补充 REQUEST_INSTALL_PACKAGES 权限）\n- v1.1 需手动安装一次本版，之后可正常应用内更新",
+  "sha256": "90976a8a4c857711eeff4d1f03a6d5545990669bcc3cd4db47ddd1d290c3184d"
 }
