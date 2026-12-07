@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.3",
-  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.3/goodgym-cam-1.2.3.apk",
+  "versionCode": 7,
+  "versionName": "1.2.4",
+  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.4/goodgym-cam-1.2.4.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.3/goodgym-cam-1.2.3.apk"
+    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.4/goodgym-cam-1.2.4.apk"
   ],
-  "changelog": "- 推流改为仅前台运行：按 Home、锁屏或切换 App 会主动停止并清除通知，不再出现「通知还在、画面没了」\n- 修复 MjpegServer 单客户端切换竞态：重连后状态准确，旧连接不会误清新客户端\n- 应用内更新加固：强制 HTTPS、校验完整下载长度、下载可取消；授予「安装未知应用」权限后直接继续安装，不再重新下载\n- 切换到固定 release 签名（证书 `de5d0fa6…`）；早期 debug 签名版本需卸载一次才能升级\n- 访问码鉴权与关键点质量提示沿用 1.2.1",
-  "sha256": "56ed066c5608f3ab8b106e46dc3dd54b165e226c09cac70a79e9baeb8ae7694a"
+  "changelog": "- 重构推流页内部结构：相机枚举、设置控件与更新流程拆分为独立组件，界面和操作保持不变\n- 下载进度弹窗改用 AlertDialog + ProgressBar，保留取消、速度/百分比显示和授权后继续安装\n- 通知渠道改为中文「摄像头推流」，并自动清理旧的英文渠道\n- 版本号、更新清单地址与调试开关统一由 BuildConfig 管理\n- 同步包含桌面端推理频率自适应（按实测推理耗时在 20–12Hz 间调整，不在本 APK 运行）\n- 覆盖安装保留数据",
+  "sha256": "c0e8ee59adf30c527a27517bd71ff8efcdeadb903553ee3959f66c1101fdcd67"
 }
