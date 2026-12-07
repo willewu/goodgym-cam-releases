@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.1/goodgym-cam-1.2.1.apk",
+  "versionCode": 6,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.3/goodgym-cam-1.2.3.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.1/goodgym-cam-1.2.1.apk"
+    "https://gh-proxy.com/https://github.com/willewu/goodgym-cam-releases/releases/download/v1.2.3/goodgym-cam-1.2.3.apk"
   ],
-  "changelog": "- 推流访问码：电脑连接需输入手机屏幕上的 6 位数字；错误访问码不会打断现有画面\n- 桌面端连接对话框支持访问码，发现列表标注「需访问码」\n- 画面顶部新增关键点质量提示（脚踝/关键点缺失、竖屏模式不匹配、漂移等）\n- 修复点击「下载并安装」时的崩溃（补充 REQUEST_INSTALL_PACKAGES 权限）\n- v1.1 需手动安装一次本版，之后可正常应用内更新",
-  "sha256": "90976a8a4c857711eeff4d1f03a6d5545990669bcc3cd4db47ddd1d290c3184d"
+  "changelog": "- 推流改为仅前台运行：按 Home、锁屏或切换 App 会主动停止并清除通知，不再出现「通知还在、画面没了」\n- 修复 MjpegServer 单客户端切换竞态：重连后状态准确，旧连接不会误清新客户端\n- 应用内更新加固：强制 HTTPS、校验完整下载长度、下载可取消；授予「安装未知应用」权限后直接继续安装，不再重新下载\n- 切换到固定 release 签名（证书 `de5d0fa6…`）；早期 debug 签名版本需卸载一次才能升级\n- 访问码鉴权与关键点质量提示沿用 1.2.1",
+  "sha256": "56ed066c5608f3ab8b106e46dc3dd54b165e226c09cac70a79e9baeb8ae7694a"
 }
